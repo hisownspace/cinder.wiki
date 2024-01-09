@@ -1,3 +1,11 @@
 Welcome to the cinder wiki!
 
-[[Database Schema|Database Schema]]
+# Required Documentation
+
+## [[Database Schema|Database Schema]]
+
+## [[Feature List (MVP)|Feature List (MVP)]]
+
+## [[User Stories|User Stories]]
+
+# Recommended Documentation
