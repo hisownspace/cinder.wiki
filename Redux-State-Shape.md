@@ -3,14 +3,23 @@
     session: { 
         user: 1,
         matches: [2, ...],
-        messages: [1, ...]
+        messageIds: [1, ...],
+        allMessages: {
+            byId: {
+                7: {
+                    content: "Hey, you're on fire.",
+                    senderId: 1
+                    recipientId: 2
+                    createdAt: 'Wed Dec 31 1969 19:00:00 GMT-0500 (Eastern Standard Time)'
+            },
+            ...
     },
     users: {
         byId: {
             1: {
                 username: "burninglog,
-                profile_image_url: "http://images.com/image-1",
-                images: [5, ...]
+                profileImageUrl: "http://images.com/image-1",
+                imageIds: [5, ...]
             },
             ...
         }
@@ -19,8 +28,8 @@
     images: {
         byId: {
             1: {
-                user_id: 1
-                image_url: "http://images.com/image-16",
+                userId: 1
+                imageUrl: "http://images.com/image-16",
             },
             ...
         }
