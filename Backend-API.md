@@ -5,7 +5,8 @@ All endpoints that require a current user to be logged in.
   * Status Code: 401
   * Headers:
     * Content-Type: application/json
-  * Body: ```
+  * Body:
+    * ```
 {
   "message": "Authentication required!"
 }
