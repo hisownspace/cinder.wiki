@@ -6,11 +6,11 @@ All endpoints that require a current user to be logged in.
   * Headers:
     * Content-Type: application/json
   * Body:
-```
+    ```
     {
         "message": "Authentication required!"
     }
-```
+    ```
 
 
 All endpoints that require a current user to be logged in.
@@ -21,8 +21,8 @@ All endpoints that require a current user to be logged in.
   * Headers:
     * Content-Type: application/json
   * Body:
-   ```
-{
-  "message": "Authentication required!"
-}
-```
+    ```
+    {
+      "message": "Authentication required!"
+    }
+    ```
