@@ -1,9 +1,10 @@
-# Authorization
+## Authorization
 
 As an unauthorized user, when I visit the site, I will be presented with the login page, and I will not be able to access any of the site features until I create an account with valid data or log in with the existing credentials.
 ### For user creation
 Required fields:
 * Username
+
 Optional Fields:
 * Profile Picture
 * About Me
@@ -13,7 +14,7 @@ Required Fields:
 
 Once I sign up/in, I am authorized to access all of the features of the site, including matching, messaging, and viewing profiles.
 
-# Matching
+## Matching
 
 After authorization, I will be sent to the main page, which prominently features a random user that I have not selected or skipped. I will be given the opportunity to view their profile picture, about me, and username, as well as to select or skip them. I cannot view other users from this page until I have either selected or skipped the currently viewed user.
 ### To match or skip
