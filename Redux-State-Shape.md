@@ -22,7 +22,7 @@
         byId: {
             1: {
                 username: "burninglog",
-                profileImageUrl: "http://images.com/image-1",
+                profileImageUrl: "https://images.com/image-1",
                 imageIds: [5, ...],
             },
             ...
