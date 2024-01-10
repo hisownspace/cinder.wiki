@@ -1,4 +1,4 @@
-All Endpoints that require authentication when requested by an unauthenticated user
+All endpoints that require authentication when requested by an unauthenticated user
 
 * Request: `GET` or `POST` to any URI other than `/api/login` or `/api/signup` from unauthenticated user
 * Error Response: Require authentication
@@ -8,13 +8,22 @@ All Endpoints that require authentication when requested by an unauthenticated u
   * Body:
     ```
     {
-        "errors": ["Authentication required!"]
+        "errors": { "authentication": "Authentication required!" }
     }
     ```
 
-All endpoints that require a current user to be logged in.
+## Sign Up
 
-* Request: endpoints that require authentication
+* Request: 
+  * Method: `POST`
+  * URI: `/api/signup`
+  * Body:
+    ```
+    {
+        "username": "burninglog",
+        "profileImageUrl": "https://images.com/image-1"
+    }
+    ```
 * Error Response: Require authentication
   * Status Code: 401
   * Headers:
@@ -22,6 +31,6 @@ All endpoints that require a current user to be logged in.
   * Body:
     ```
     {
-      "message": "Authentication required!"
+        "message": "Authentication required!"
     }
     ```
