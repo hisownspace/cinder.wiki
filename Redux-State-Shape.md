@@ -2,8 +2,8 @@
 {
     session: {
         user: 1,
-        matches: [2],
-        messageIds: [1],
+        matches: [2, ...],
+        messageIds: [1, ...],
         allMessages: {
             byId: {
                 7: {
@@ -23,7 +23,7 @@
             1: {
                 username: "burninglog",
                 profileImageUrl: "http://images.com/image-1",
-                imageIds: [5],
+                imageIds: [5, ...],
             },
             ...
         },
