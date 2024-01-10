@@ -6,7 +6,7 @@ Required fields:
 * Username
 
 Optional Fields:
-* Profile Picture
+* Profile Picture (A default image will be used if i do not provide one)
 * About Me
 
 ### For sign up
