@@ -13,7 +13,8 @@ All endpoints that require authentication when requested by an unauthenticated u
     ```
 
 
-## Sign Up (SUCCESS)
+## Sign Up
+### SUCCESS
 
 * Request: 
   * Method: `POST`
@@ -37,7 +38,8 @@ All endpoints that require authentication when requested by an unauthenticated u
     ```
 
 
-## Sign Up (FAILURE)
+## Sign Up
+### FAILURE
 
 * Request: 
   * Method: `POST`
@@ -70,7 +72,8 @@ All endpoints that require authentication when requested by an unauthenticated u
     }
     ```
 
-## Log In (SUCCESS)
+## Log In
+### SUCCESS
 
 * Request: 
   * Method: `POST`
@@ -93,7 +96,8 @@ All endpoints that require authentication when requested by an unauthenticated u
     ```
 
 
-## Log In (FAILURE)
+## Log In
+### FAILURE
 
 * Request: 
   * Method: `POST`
