@@ -1,11 +1,13 @@
 Welcome to the cinder wiki!
 
-# Required Documentation
+## Required Documentation
 
-## [[Database Schema|Database Schema]]
+### [[Database Schema|Database Schema]]
 
-## [[Feature List (MVP)|Feature List (MVP)]]
+### [[Feature List (MVP)|Feature List (MVP)]]
 
-## [[User Stories|User Stories]]
+### [[User Stories|User Stories]]
 
-# Recommended Documentation
+## Recommended Documentation
+
+### [[Redux State Shape| Redux State Shape]]
