@@ -1,5 +1,5 @@
 ### Users (CR)
-* Users can sign up with a new account, and are required to provide a username, and an optional about me
+* Users can sign up with a new account, and are required to provide a username, and an optional about me and profile image
 * (Bonus Goal: image upload for users using cloud storage service)
 
 ### Images (CRD)
