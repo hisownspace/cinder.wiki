@@ -23,4 +23,8 @@ I can use drag and drop functionality (or two marked buttons) to match or skip t
 
 ## Messaging
 
+Once a I have matched with another user, I can send, receive messages to and from the matched user, and edit and delete any messages I have sent. When either I or the other matched user have decided to unmatch, I can read my sent and received messages, but I can no longer update or edit any messages.
 
+## Unmatching
+
+In addition to the effects on messages, when I or the user matched with me decides to unmatch, we will both be added back into each other's pool, and we will be given the opportunity to match again. If we match again, we will be given the opportunity to resume our messages once more.
