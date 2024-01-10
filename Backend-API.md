@@ -12,7 +12,8 @@ All endpoints that require authentication when requested by an unauthenticated u
     }
     ```
 
-## Sign Up
+
+## Sign Up (SUCCESS)
 
 * Request: 
   * Method: `POST`
@@ -24,13 +25,92 @@ All endpoints that require authentication when requested by an unauthenticated u
         "profileImageUrl": "https://images.com/image-1"
     }
     ```
-* Error Response: Require authentication
-  * Status Code: 401
+* Response:
+  * Status Code: 201
   * Headers:
     * Content-Type: application/json
   * Body:
     ```
     {
-        "message": "Authentication required!"
+        "user": 1            
+    }
+    ```
+
+
+## Sign Up (FAILURE)
+
+* Request: 
+  * Method: `POST`
+  * URI: `/api/signup`
+  * Body:
+    ```
+    {
+        "username": "burninglog",
+        "profileImageUrl": "https://images.com/image-2"
+    }
+    ```
+* Response (existing username):
+  * Status Code: 409
+  * Headers:
+    * Content-Type: application/json
+  * Body:
+    ```
+    {
+        "errors": { "username": "Username already exists!" }            
+    }
+    ```
+* Response (username too long):
+  * Status Code: 409
+  * Headers:
+    * Content-Type: application/json
+  * Body:
+    ```
+    {
+        "errors": { "username": "Username cannot be more than 50 characters!" }            
+    }
+    ```
+
+## Log In (SUCCESS)
+
+* Request: 
+  * Method: `POST`
+  * URI: `/api/login`
+  * Body:
+    ```
+    {
+        "username": "burninglog"
+    }
+    ```
+* Response:
+  * Status Code: 200
+  * Headers:
+    * Content-Type: application/json
+  * Body:
+    ```
+    {
+        "user": 1            
+    }
+    ```
+
+
+## Log In (FAILURE)
+
+* Request: 
+  * Method: `POST`
+  * URI: `/api/login`
+  * Body:
+    ```
+    {
+        "username": "notarealuser"
+    }
+    ```
+* Response:
+  * Status Code: 200
+  * Headers:
+    * Content-Type: application/json
+  * Body:
+    ```
+    {
+        "errors": { "authentication": "Username does not exist!" }            
     }
     ```
