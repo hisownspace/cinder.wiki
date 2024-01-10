@@ -1,7 +1,7 @@
 ### Database Schema
 ![cinder-db](https://github.com/hisownspace/cinder/assets/61633951/e087e4bf-b3b7-44e0-9e94-179c7d911753)
 
-
+```
 Table matches {
   selected_user_id integer [primary key]
   selecting_user_id integer [primary key]
@@ -37,3 +37,4 @@ Ref: users.id < matches.selected_user_id
 
 Ref: users.id < messages.sender_id
 Ref: users.id < messages.recipient_id
+```
