@@ -1,6 +1,6 @@
-# USERS
+## USERS
 
-## All endpoints that require authentication when requested by an unauthenticated user
+### All endpoints that require authentication when requested by an unauthenticated user
 
 - Request: `GET` or `POST` to any URI other than `/api/login` or `/api/signup` from unauthenticated user
 - Error Response: Require authentication
@@ -14,7 +14,7 @@
     }
     ```
 
-## Sign Up
+### Sign Up
 
 - Request:
   - Method: `POST`
@@ -27,7 +27,7 @@
     }
     ```
 
-### SUCCESS
+**SUCCESS**
 
 - Response:
   - Status Code: 201
