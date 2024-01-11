@@ -95,7 +95,7 @@
 
 ### FAILURE
 
-* Request: 
+* Request:
   * Method: `POST`
   * URI: `/api/login`
   * Body:
@@ -163,28 +163,6 @@
     }
     ```
 
-### SUCCESS
-
-* Request: 
-  * Method: `GET`
-  * URI: `/api/users/1`
-  * Body: None
-
-* Response:
-  * Status Code: 200
-  * Headers:
-    * Content-Type: application/json
-  * Body:
-    ```
-    {
-        "user": {
-            "username": "burninglog",
-            "profileImageUrl": "https://images.com/image-1",
-            "imageIds": [5, ...]
-        }
-    }
-    ```
-
 ### FAILURE
 
 * Request: 
@@ -203,6 +181,30 @@
     }
     ```
 
+## Get All Images
+### SUCCESS
+
+* Request: 
+  * Method: `GET`
+  * URI: `/api/images`
+  * Body: None
+
+* Response:
+  * Status Code: 200
+  * Headers:
+    * Content-Type: application/json
+  * Body:
+    ```
+    {
+        "images": [
+            {
+            "userId": 1,
+            "profileImageUrl": "https://images.com/image-16"
+            },
+            ...
+        ]
+    }
+    ```
 ## Get A Single Image
 ### SUCCESS
 
@@ -220,7 +222,7 @@
     {
         "image": {
             "userId": 1,
-            "profileImageUrl": "https://images.com/image-16",
+            "profileImageUrl": "https://images.com/image-16"
         }
     }
     ```
@@ -258,5 +260,33 @@
     ```
     {
         "matches": [5, ...]
+    }
+    ```
+
+## Get All Messages With a Specific User
+### SUCCESS
+
+* Request: 
+  * Method: `GET`
+  * URI: `/api/users/<int:id>/messages/<int:id>`
+  * Body: None
+
+* Response:
+  * Status Code: 200
+  * Headers:
+    * Content-Type: application/json
+  * Body:
+    ```
+    {
+        "messages": [
+            {
+                "id": 1,
+                "sender_id": 1,
+                "recipient_id": 5,
+                "content": "You're so hot!",
+                "created_at": "1971-01-01 00:00:00",
+                "updated_at": "1971-01-01 00:00:00"
+            }
+        ]
     }
     ```
