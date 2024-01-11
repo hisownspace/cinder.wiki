@@ -12,6 +12,8 @@
     }
     ```
 
+# USERS
+
 ## Sign Up
 
 - Request:
@@ -164,6 +166,8 @@
     }
     ```
 
+# IMAGES
+
 ## Add an Image to Profile
 
 - Request:
@@ -292,6 +296,8 @@
     }
     ```
 
+# MATCHES
+
 ## Match with a Specific User
 
 - Request:
@@ -373,6 +379,8 @@
         "errors": { "match": "You are not matched with this user!" }
     }
     ```
+
+# MESSAGES
 
 ## Send A Message To a Specific User
 
