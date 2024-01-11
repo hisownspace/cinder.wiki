@@ -177,7 +177,7 @@
   * Body:
     ```
     {
-        "errors": { "user": "User does not exist!" },
+        "errors": { "user": "User does not exist!" }
     }
     ```
 
@@ -286,7 +286,8 @@
                 "content": "You're so hot!",
                 "created_at": "1971-01-01 00:00:00",
                 "updated_at": "1971-01-01 00:00:00"
-            }
+            },
+            ...
         ]
     }
     ```
