@@ -40,7 +40,7 @@
     }
     ```
 
-### FAILURE
+**FAILURE**
 
 - Response (existing username):
   - Status Code: 409
@@ -63,7 +63,7 @@
     }
     ```
 
-## Log In
+### Log In
 
 - Request:
   - Method: `POST`
@@ -75,7 +75,7 @@
     }
     ```
 
-### SUCCESS
+**SUCCESS**
 
 - Response:
   - Status Code: 200
@@ -88,7 +88,7 @@
     }
     ```
 
-### FAILURE
+**FAILURE**
 
 - Response:
   - Status Code: 401
@@ -101,14 +101,14 @@
     }
     ```
 
-## Get All Users
+### Get All Users
 
 - Request:
   - Method: `GET`
   - URI: `/api/users`
   - Body: None
 
-### SUCCESS
+**SUCCESS**
 
 - Response:
   - Status Code: 200
@@ -128,7 +128,7 @@
     }
     ```
 
-## Get A Single User
+### Get A Single User
 
 - Request:
 
@@ -136,7 +136,7 @@
   - URI: `/api/users/1`
   - Body: None
 
-### SUCCESS
+**SUCCESS**
 
 - Response:
   - Status Code: 200
@@ -153,7 +153,7 @@
     }
     ```
 
-### FAILURE
+**FAILURE**
 
 - Response:
   - Status Code: 404
@@ -166,9 +166,9 @@
     }
     ```
 
-# IMAGES
+## IMAGES
 
-## Add an Image to Profile
+### Add an Image to Profile
 
 - Request:
 
@@ -182,7 +182,7 @@
     }
     ```
 
-### SUCCESS
+**SUCCESS**
 
 - Response:
   - Status Code: 201
@@ -198,7 +198,7 @@
     }
     ```
 
-## Get All Images
+### Get All Images
 
 - Request:
 
@@ -206,7 +206,7 @@
   - URI: `/api/images`
   - Body: None
 
-### SUCCESS
+**SUCCESS**
 
 - Response:
   - Status Code: 200
@@ -225,7 +225,7 @@
     }
     ```
 
-## Get A Single Image
+### Get A Single Image
 
 - Request:
 
@@ -233,7 +233,7 @@
   - URI: `/api/images/1`
   - Body: None
 
-### SUCCESS
+**SUCCESS**
 
 - Response:
   - Status Code: 200
@@ -249,7 +249,7 @@
     }
     ```
 
-### FAILURE
+**FAILURE**
 
 - Response:
   - Status Code: 404
@@ -262,7 +262,7 @@
     }
     ```
 
-## Delete A Single Image
+### Delete A Single Image
 
 - Request:
 
@@ -270,7 +270,7 @@
   - URI: `/api/images/1`
   - Body: None
 
-### SUCCESS
+**SUCCESS**
 
 - Response:
   - Status Code: 200
@@ -283,7 +283,7 @@
     }
     ```
 
-### FAILURE
+**FAILURE**
 
 - Response:
   - Status Code: 404
@@ -296,9 +296,9 @@
     }
     ```
 
-# MATCHES
+## MATCHES
 
-## Match with a Specific User
+### Match with a Specific User
 
 - Request:
 
@@ -312,7 +312,7 @@
     }
     ```
 
-### SUCCESS
+**SUCCESS**
 
 - Response:
   - Status Code: 201
@@ -325,7 +325,7 @@
     }
     ```
 
-## Get All Matches
+### Get All Matches
 
 - Request:
 
@@ -333,7 +333,7 @@
   - URI: `/api/users/<int:id>/matches`
   - Body: None
 
-### SUCCESS
+**SUCCESS**
 
 - Response:
   - Status Code: 200
@@ -346,7 +346,7 @@
     }
     ```
 
-## Unmatch With a Specific User
+### Unmatch With a Specific User
 
 - Request:
 
@@ -354,7 +354,7 @@
   - URI: `/api/users/<int:id>/matches<int:id>`
   - Body: None
 
-### SUCCESS
+**SUCCESS**
 
 - Response:
   - Status Code: 200
@@ -367,7 +367,7 @@
     }
     ```
 
-### FAILURE
+**FAILURE**
 
 - Response:
   - Status Code: 404
@@ -380,9 +380,9 @@
     }
     ```
 
-# MESSAGES
+## MESSAGES
 
-## Send A Message To a Specific User
+### Send A Message To a Specific User
 
 - Request:
 
@@ -397,7 +397,7 @@
     }
     ```
 
-### SUCCESS
+**SUCCESS**
 
 - Response:
   - Status Code: 201
@@ -417,14 +417,14 @@
     }
     ```
 
-## Get All Messages
+### Get All Messages
 
 - Request:
   - Method: `GET`
   - URI: `/api/users/<int:id>/messages`
   - Body: None
 
-### SUCCESS
+**SUCCESS**
 
 - Response:
   - Status Code: 200
@@ -447,14 +447,14 @@
     }
     ```
 
-## Get All Messages With A specific User
+### Get All Messages With A specific User
 
 - Request:
   - Method: `GET`
   - URI: `/api/users/<int:id>/messages/<int:id>`
   - Body: None
 
-### SUCCESS
+**SUCCESS**
 
 - Response:
   - Status Code: 200
@@ -467,7 +467,7 @@
     }
     ```
 
-## Update a Specific Message
+### Update a Specific Message
 
 - Request:
   - Method: `UPDATE`
@@ -479,7 +479,7 @@
     },
     ```
 
-### SUCCESS
+**SUCCESS**
 
 - Response:
   - Status Code: 200
@@ -492,7 +492,7 @@
     }
     ```
 
-### FAILURE
+**FAILURE**
 
 - Response:
   - Status Code: 400
@@ -505,14 +505,14 @@
     }
     ```
 
-## Delete a Specific Message
+### Delete a Specific Message
 
 - Request:
   - Method: `DELETE`
   - URI: `/api/messages/<int:id>`
   - Body: None
 
-### SUCCESS
+**SUCCESS**
 
 - Response:
   - Status Code: 200
