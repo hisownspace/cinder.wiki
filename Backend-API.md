@@ -88,15 +88,6 @@
 
 ### FAILURE
 
-- Request:
-  - Method: `POST`
-  - URI: `/api/login`
-  - Body:
-    ```
-    {
-        "username": "notarealuser"
-    }
-    ```
 - Response:
   - Status Code: 401
   - Headers:
@@ -256,12 +247,6 @@
 
 ### FAILURE
 
-- Request:
-
-  - Method: `GET`
-  - URI: `/api/images/111`
-  - Body: None
-
 - Response:
   - Status Code: 404
   - Headers:
@@ -309,8 +294,6 @@
 
 ## Match with a Specific User
 
-### SUCCESS
-
 - Request:
 
   - Method: `POST`
@@ -322,6 +305,8 @@
         "selectingUserId": 5,
     }
     ```
+
+### SUCCESS
 
 - Response:
   - Status Code: 201
@@ -336,13 +321,13 @@
 
 ## Get All Matches
 
-### SUCCESS
-
 - Request:
 
   - Method: `GET`
   - URI: `/api/users/<int:id>/matches`
   - Body: None
+
+### SUCCESS
 
 - Response:
   - Status Code: 200
@@ -391,8 +376,6 @@
 
 ## Send A Message To a Specific User
 
-### SUCCESS
-
 - Request:
 
   - Method: `POST`
@@ -405,6 +388,8 @@
         "content": "You're so hot!"
     }
     ```
+
+### SUCCESS
 
 - Response:
   - Status Code: 201
