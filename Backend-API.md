@@ -1,4 +1,4 @@
-All endpoints that require authentication when requested by an unauthenticated user
+## All endpoints that require authentication when requested by an unauthenticated user
 
 * Request: `GET` or `POST` to any URI other than `/api/login` or `/api/signup` from unauthenticated user
 * Error Response: Require authentication
@@ -8,7 +8,7 @@ All endpoints that require authentication when requested by an unauthenticated u
   * Body:
     ```
     {
-        "errors": { "authentication": "Authentication required!" }
+        "errors": { "unauthorized": "Authentication required!" }
     }
     ```
 
@@ -37,8 +37,6 @@ All endpoints that require authentication when requested by an unauthenticated u
     }
     ```
 
-
-## Sign Up
 ### FAILURE
 
 * Request: 
@@ -62,7 +60,7 @@ All endpoints that require authentication when requested by an unauthenticated u
     }
     ```
 * Response (username too long):
-  * Status Code: 409
+  * Status Code: 400
   * Headers:
     * Content-Type: application/json
   * Body:
@@ -95,8 +93,6 @@ All endpoints that require authentication when requested by an unauthenticated u
     }
     ```
 
-
-## Log In
 ### FAILURE
 
 * Request: 
@@ -109,12 +105,150 @@ All endpoints that require authentication when requested by an unauthenticated u
     }
     ```
 * Response:
+  * Status Code: 401
+  * Headers:
+    * Content-Type: application/json
+  * Body:
+    ```
+    {
+        "errors": { "unauthorized": "Username does not exist!" }            
+    }
+    ```
+## Get All Users
+### SUCCESS
+
+* Request: 
+  * Method: `GET`
+  * URI: `/api/users`
+  * Body: None
+
+* Response:
   * Status Code: 200
   * Headers:
     * Content-Type: application/json
   * Body:
     ```
     {
-        "errors": { "authentication": "Username does not exist!" }            
+        "users": [
+            {
+                "username": "burninglog",
+                "profileImageUrl": "https://images.com/image-1",
+                "imageIds": [5, ...]
+            },
+            ...
+        ]
+    }
+    ```
+
+## Get A Single User
+### SUCCESS
+
+* Request: 
+  * Method: `GET`
+  * URI: `/api/users/1`
+  * Body: None
+
+* Response:
+  * Status Code: 200
+  * Headers:
+    * Content-Type: application/json
+  * Body:
+    ```
+    {
+        "user": {
+            "username": "burninglog",
+            "profileImageUrl": "https://images.com/image-1",
+            "imageIds": [5, ...]
+        }
+    }
+    ```
+
+
+## Get All Images
+### SUCCESS
+
+* Request: 
+  * Method: `GET`
+  * URI: `/api/images`
+  * Body: None
+
+* Response:
+  * Status Code: 200
+  * Headers:
+    * Content-Type: application/json
+  * Body:
+    ```
+    {
+        "images": [
+            {
+                "userId": 1,
+                "profileImageUrl": "https://images.com/image-16",
+            },
+            ...
+        ]
+    }
+    ```
+
+## Get A Single Image
+### SUCCESS
+
+* Request: 
+  * Method: `GET`
+  * URI: `/api/images/1`
+  * Body: None
+
+* Response:
+  * Status Code: 200
+  * Headers:
+    * Content-Type: application/json
+  * Body:
+    ```
+    {
+        "image": {
+            "userId": 1,
+            "profileImageUrl": "https://images.com/image-16",
+        }
+    }
+    ```
+### FAILURE
+
+* Request: 
+  * Method: `GET`
+  * URI: `/api/images/111`
+  * Body: None
+
+* Response:
+  * Status Code: 404
+  * Headers:
+    * Content-Type: application/json
+  * Body:
+    ```
+    {
+        "errors": { "image": "Image does not exist!" }
+    }
+    ```
+
+## Get All Matches
+### SUCCESS
+
+* Request: 
+  * Method: `GET`
+  * URI: `/api/users/<int:id>/matches`
+  * Body: None
+
+* Response:
+  * Status Code: 200
+  * Headers:
+    * Content-Type: application/json
+  * Body:
+    ```
+    {
+        "images": [
+            {
+                "userId": 1,
+                "profileImageUrl": "https://images.com/image-16",
+            },
+            ...
+        ]
     }
     ```
