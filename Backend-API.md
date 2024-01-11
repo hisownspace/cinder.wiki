@@ -1,3 +1,5 @@
+# USERS
+
 ## All endpoints that require authentication when requested by an unauthenticated user
 
 - Request: `GET` or `POST` to any URI other than `/api/login` or `/api/signup` from unauthenticated user
@@ -11,8 +13,6 @@
         "errors": { "unauthorized": "Authentication required!" }
     }
     ```
-
-# USERS
 
 ## Sign Up
 
