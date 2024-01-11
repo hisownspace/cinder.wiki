@@ -163,13 +163,11 @@
     }
     ```
 
-
-## Get All Images
 ### SUCCESS
 
 * Request: 
   * Method: `GET`
-  * URI: `/api/images`
+  * URI: `/api/users/1`
   * Body: None
 
 * Response:
@@ -179,13 +177,29 @@
   * Body:
     ```
     {
-        "images": [
-            {
-                "userId": 1,
-                "profileImageUrl": "https://images.com/image-16",
-            },
-            ...
-        ]
+        "user": {
+            "username": "burninglog",
+            "profileImageUrl": "https://images.com/image-1",
+            "imageIds": [5, ...]
+        }
+    }
+    ```
+
+### FAILURE
+
+* Request: 
+  * Method: `GET`
+  * URI: `/api/users/111`
+  * Body: None
+
+* Response:
+  * Status Code: 404
+  * Headers:
+    * Content-Type: application/json
+  * Body:
+    ```
+    {
+        "errors": { "user": "User does not exist!" },
     }
     ```
 
@@ -243,12 +257,6 @@
   * Body:
     ```
     {
-        "images": [
-            {
-                "userId": 1,
-                "profileImageUrl": "https://images.com/image-16",
-            },
-            ...
-        ]
+        "matches": [5, ...]
     }
     ```
