@@ -291,3 +291,93 @@
         ]
     }
     ```
+
+## Send A Message To a Specific User
+### SUCCESS
+
+* Request: 
+  * Method: `POST`
+  * URI: `/api/users/<int:id>/messages/<int:id>`
+  * Body:
+    ```
+    {
+        "sender_id": 1,
+        "recipient_id": 5,
+        "content": "You're so hot!"
+    }
+    ```
+
+* Response:
+  * Status Code: 201
+  * Headers:
+    * Content-Type: application/json
+  * Body:
+    ```
+    {
+        "message": {
+            "id": 1,
+            "sender_id": 1,
+            "recipient_id": 5,
+            "content": "You're so hot!",
+            "created_at": "1971-01-01 00:00:00",
+            "updated_at": "1971-01-01 00:00:00"
+        },
+    }
+    ```
+
+## Match with a Specific User
+### SUCCESS
+
+* Request: 
+  * Method: `POST`
+  * URI: `/api/match`
+  * Body:
+    ```
+    {
+        "selectedUserId": 1,
+        "selectingUserId": 5,
+    }
+    ```
+
+* Response:
+  * Status Code: 201
+  * Headers:
+    * Content-Type: application/json
+  * Body:
+    ```
+    {
+        "match": {
+            "sender_id": 1,
+            "recipient_id": 5,
+        },
+    }
+    ```
+
+
+## Add an Image to Profile
+### SUCCESS
+
+* Request: 
+  * Method: `POST`
+  * URI: `/api/images`
+  * Body:
+    ```
+    {
+        "userId": 1,
+        "imageUrl": "https://images.com/image-3"
+    }
+    ```
+
+* Response:
+  * Status Code: 201
+  * Headers:
+    * Content-Type: application/json
+  * Body:
+    ```
+    {
+        "match": {
+            "sender_id": 1,
+            "recipient_id": 5,
+        },
+    }
+    ```
